@@ -61,3 +61,5 @@ not an implementation" y por eso tengo varias interfaces y una clase abstracta.
 
 Ahi se puede apreciar que se cumple con el requisito de la cobertura, respecto a las issues aceptadas,
 solo son relacionadas a los system prints pues dice que mejor use logs pero no entendi.
+
+Ahora para la ejecucion de la aplicacion solo basta colocar mvn spring-boot:run.
