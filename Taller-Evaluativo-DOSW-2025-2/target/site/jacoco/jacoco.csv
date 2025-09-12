@@ -1,2 +1,10 @@
 GROUP,PACKAGE,CLASS,INSTRUCTION_MISSED,INSTRUCTION_COVERED,BRANCH_MISSED,BRANCH_COVERED,LINE_MISSED,LINE_COVERED,COMPLEXITY_MISSED,COMPLEXITY_COVERED,METHOD_MISSED,METHOD_COVERED
-Taller-Evaluativo-DOSW-2025-2,edu.dosw.taller,TallerEvaluativoDosw20252Application,5,3,0,0,2,1,1,1,1,1
+Taller-Evaluativo-DOSW-2025-2,edu.dosw.taller,TallerEvaluativoDosw20252Application,88,0,6,0,32,0,7,0,3,0
+Taller-Evaluativo-DOSW-2025-2,edu.dosw.taller,Agent,0,3,0,0,0,1,0,1,0,1
+Taller-Evaluativo-DOSW-2025-2,edu.dosw.taller,WarningAgent,0,27,1,1,0,6,1,2,0,2
+Taller-Evaluativo-DOSW-2025-2,edu.dosw.taller,StockObserver,0,45,1,3,0,14,1,6,0,4
+Taller-Evaluativo-DOSW-2025-2,edu.dosw.taller,StockSystem,8,97,0,2,3,22,2,10,2,9
+Taller-Evaluativo-DOSW-2025-2,edu.dosw.taller,GenericProductFactory,0,44,0,0,0,12,0,2,0,2
+Taller-Evaluativo-DOSW-2025-2,edu.dosw.taller,GenericProduct,0,33,0,0,0,12,0,6,0,6
+Taller-Evaluativo-DOSW-2025-2,edu.dosw.taller,LogAgent,0,27,1,1,0,6,1,2,0,2
+Taller-Evaluativo-DOSW-2025-2,edu.dosw.taller,StockEvent,0,21,0,0,0,8,0,4,0,4

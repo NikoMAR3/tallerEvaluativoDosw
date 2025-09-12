@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="es"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>StockSystem.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">Taller-Evaluativo-DOSW-2025-2</a> &gt; <a href="index.source.html" class="el_package">edu.dosw.taller</a> &gt; <span class="el_source">StockSystem.java</span></div><h1>StockSystem.java</h1><pre class="source lang-java linenums">package edu.dosw.taller;
+
+import java.util.ArrayList;
+import java.util.List;
+
+<span class="fc" id="L6">public class StockSystem {</span>
+    private ProductsFactory productsFactory;
+<span class="fc" id="L8">    private List&lt;Observer&gt; observers = new ArrayList&lt;&gt;();</span>
+<span class="fc" id="L9">    private List&lt;Product&gt; products = new ArrayList&lt;&gt;();</span>
+
+    public void setProductsFactory(ProductsFactory productsFactory) {
+<span class="nc" id="L12">        this.productsFactory = productsFactory;</span>
+
+<span class="nc" id="L14">    }</span>
+    public Product createProduct(){
+<span class="nc" id="L16">        return productsFactory.createProduct();</span>
+    }
+
+    public void addObserver(Observer observer){
+<span class="fc" id="L20">        observers.add(observer);</span>
+<span class="fc" id="L21">    }</span>
+    public void notifyObservers(Event event){
+<span class="fc" id="L23">        observers.forEach(o -&gt; o.update(event));</span>
+<span class="fc" id="L24">    }</span>
+    public void delObserver(Observer observer){
+<span class="fc" id="L26">        observers.remove(observer);</span>
+<span class="fc" id="L27">    }</span>
+    public void modifyProductStock(String productName,int newStock){
+<span class="fc" id="L29">        products.stream()</span>
+<span class="fc" id="L30">                .filter(p -&gt; p.getName().equalsIgnoreCase(productName))</span>
+<span class="fc" id="L31">                .findFirst()</span>
+<span class="fc" id="L32">                .ifPresent(p -&gt; {</span>
+<span class="fc" id="L33">                    p.setStock(newStock);</span>
+<span class="fc bfc" id="L34" title="All 2 branches covered.">                    if (p.getStock() &lt; 5) {</span>
+<span class="fc" id="L35">                        notifyObservers(new StockEvent(&quot;PRODUCT_LOWSTOCK&quot;,p.getName(),p.getStock()));</span>
+                    }else{
+<span class="fc" id="L37">                        notifyObservers(new StockEvent(&quot;PRODUCT_MODIFIED&quot;,p.getName(),p.getStock()));</span>
+                    }
+<span class="fc" id="L39">                });</span>
+<span class="fc" id="L40">    }</span>
+    public void addProduct(Product product) {
+<span class="fc" id="L42">        products.add(product);</span>
+<span class="fc" id="L43">        notifyObservers(new StockEvent(&quot;ADDED_PRODUCT&quot;,product.getName(),product.getStock()));</span>
+<span class="fc" id="L44">    }</span>
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.13.202504020838</span></div></body></html>
