@@ -2,5 +2,5 @@ projectKey=edu.dosw.taller:Taller-Evaluativo-DOSW-2025-2
 serverUrl=http://localhost:9000
 serverVersion=25.9.0.112764
 dashboardUrl=http://localhost:9000/dashboard?id=edu.dosw.taller%3ATaller-Evaluativo-DOSW-2025-2
-ceTaskId=7551dd9f-6717-4fd8-8056-50a0f2f4fd0f
-ceTaskUrl=http://localhost:9000/api/ce/task?id=7551dd9f-6717-4fd8-8056-50a0f2f4fd0f
+ceTaskId=210af769-5b92-40eb-b400-0dbdc8025675
+ceTaskUrl=http://localhost:9000/api/ce/task?id=210af769-5b92-40eb-b400-0dbdc8025675

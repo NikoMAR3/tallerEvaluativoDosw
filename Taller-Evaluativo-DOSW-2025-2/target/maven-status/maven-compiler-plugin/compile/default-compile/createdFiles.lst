@@ -1,1 +1,13 @@
+edu\dosw\taller\StockObserver.class
+edu\dosw\taller\GenericProduct.class
+edu\dosw\taller\Event.class
+edu\dosw\taller\ProductsFactory.class
+edu\dosw\taller\Product.class
+edu\dosw\taller\WarningAgent.class
+edu\dosw\taller\Observer.class
+edu\dosw\taller\StockEvent.class
+edu\dosw\taller\Agent.class
+edu\dosw\taller\GenericProductFactory.class
+edu\dosw\taller\LogAgent.class
+edu\dosw\taller\StockSystem.class
 edu\dosw\taller\TallerEvaluativoDosw20252Application.class

@@ -31,7 +31,9 @@
         <maven.compiler.target>17</maven.compiler.target>
         <maven.compiler.source>17</maven.compiler.source>
         <maven.compiler.release>17</maven.compiler.release>
+        <sonar.coverage.exclusions>**/TallerEvaluativoDosw20252Application.java</sonar.coverage.exclusions>
     </properties>
+
 	<dependencies>
 		<dependency>
 			<groupId>org.springframework.boot</groupId>
